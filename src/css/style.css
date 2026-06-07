@@ -1,0 +1,30 @@
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+}
+
+.project-card {
+  color: inherit;
+  text-decoration: none;
+}
+
+.testimonials-card {
+  display: none;
+}
+
+.testimonials-card.active {
+  display: flex;
+}
+
+.contact-modal {
+  display: none;
+}

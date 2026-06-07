@@ -31,7 +31,7 @@
         <nav class="site-nav" aria-label="Main navigation">
           <ul class="nav-list">
             <li><a href="#home">Home</a></li>
-            <li><a href="#about">About me</a></li>
+            <li><a href="#about">About Me</a></li>
             <li><a href="#services">Services</a></li>
             <li><a href="#projects">Projects</a></li>
             <li><a href="#testimonials">Testimonials</a></li>
@@ -48,13 +48,14 @@
         </a>
       </div>
     </header>
+
     <main>
       <section id="home">
         <div class="home-information">
           <p class="home-intro">Hi, I am</p>
           <h1 class="home-name">Giorgi Nonikashvili</h1>
           <h2 class="home-profession">
-            <span>Front-End</span>
+            <span>Frontend</span>
             <span>Developer</span>
           </h2>
           <p class="home-description">
@@ -173,6 +174,440 @@
           </ul>
         </div>
       </section>
+
+      <section id="services">
+        <h2 class="services-head">Services</h2>
+
+        <p class="services-text">
+          I provide frontend services focused on building clean, responsive, and
+          user-friendly web pages from design to implementation.
+        </p>
+
+        <div class="services-cards">
+          <article class="service-card">
+            <h3 class="service-title">Frontend Development</h3>
+            <p class="service-description">
+              Building well-structured web pages using semantic HTML, modern
+              CSS, and JavaScript.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <h3 class="service-title">Responsive Web Design</h3>
+            <p class="service-description">
+              Creating layouts that adapt smoothly across desktop, tablet, and
+              mobile screens.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <h3 class="service-title">Website Layout</h3>
+            <p class="service-description">
+              Turning design concepts into organized, visually clear, and
+              consistent website sections.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <h3 class="service-title">JavaScript Interactions</h3>
+            <p class="service-description">
+              Adding interactive features such as sliders, filters, forms, and
+              modal windows.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects">
+        <h2 class="projects-head">My Projects</h2>
+
+        <p class="projects-text">
+          A selection of my frontend projects, including responsive website
+          layouts, JavaScript functionality, and clean interface structure.
+        </p>
+
+        <div class="projects-filter">
+          <button class="filter-button active" type="button" data-filter="all">
+            All
+          </button>
+
+          <button class="filter-button" type="button" data-filter="web-design">
+            Web Design
+          </button>
+
+          <button class="filter-button" type="button" data-filter="javascript">
+            JavaScript
+          </button>
+        </div>
+
+        <div class="projects-grid">
+          <a
+            class="project-card"
+            href="https://gnonik1.github.io/GN-Estate/"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-category="web-design"
+            aria-label="Open GN-Estate project"
+          >
+            <img
+              class="project-image"
+              src="src/assets/images/gnestate.png"
+              alt="GN-Estate project preview"
+              loading="lazy"
+            />
+
+            <div class="project-content">
+              <p class="project-category">Web Design</p>
+              <h3 class="project-title">GN-Estate</h3>
+              <p class="project-description">
+                A real estate website layout with property cards, search
+                filters, and a clear structure for browsing listings.
+              </p>
+            </div>
+          </a>
+
+          <a
+            class="project-card"
+            href="https://gnonik1.github.io/SKY-HOUSE/"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-category="web-design"
+            aria-label="Open SKY-HOUSE project"
+          >
+            <img
+              class="project-image"
+              src="src/assets/images/skyhouse.png"
+              alt="SKY-HOUSE project preview"
+              loading="lazy"
+            />
+
+            <div class="project-content">
+              <p class="project-category">Web Design</p>
+              <h3 class="project-title">SKY-HOUSE</h3>
+              <p class="project-description">
+                An architectural landing page focused on strong visual
+                presentation, structured sections, and modern page layout.
+              </p>
+            </div>
+          </a>
+
+          <a
+            class="project-card"
+            href="https://gnonik1.github.io/Tailwind-Check/"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-category="web-design"
+            aria-label="Open Tailwind-Check project"
+          >
+            <img
+              class="project-image"
+              src="src/assets/images/tailwind.png"
+              alt="Tailwind-Check project preview"
+              loading="lazy"
+            />
+
+            <div class="project-content">
+              <p class="project-category">Web Design</p>
+              <h3 class="project-title">Tailwind-Check</h3>
+              <p class="project-description">
+                A clean travel journal layout with repeated content sections,
+                balanced spacing, and a simple responsive page structure.
+              </p>
+            </div>
+          </a>
+
+          <a
+            class="project-card"
+            href="https://gnonik1.github.io/Js-CRUD/"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-category="javascript"
+            aria-label="Open Js-CRUD project"
+          >
+            <img
+              class="project-image"
+              src="src/assets/images/js-crud.png"
+              alt="Js-CRUD project preview"
+              loading="lazy"
+            />
+
+            <div class="project-content">
+              <p class="project-category">JavaScript</p>
+              <h3 class="project-title">Js-CRUD</h3>
+              <p class="project-description">
+                A JavaScript project focused on creating, displaying, updating,
+                and managing post data through interactive UI controls.
+              </p>
+            </div>
+          </a>
+
+          <a
+            class="project-card"
+            href="https://gnonik1.github.io/Js-timers-slider/"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-category="javascript"
+            aria-label="Open Js-timers-slider project"
+          >
+            <img
+              class="project-image"
+              src="src/assets/images/js-time.png"
+              alt="Js-timers-slider project preview"
+              loading="lazy"
+            />
+
+            <div class="project-content">
+              <p class="project-category">JavaScript</p>
+              <h3 class="project-title">Js-timers-slider</h3>
+              <p class="project-description">
+                An interactive JavaScript exercise with timer functionality,
+                image slider controls, and dynamic interface behavior.
+              </p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section id="testimonials">
+        <h2 class="testimonials-head">Testimonials</h2>
+
+        <p class="testimonials-text">
+          Feedback from people who value clear communication, organized work,
+          and thoughtful frontend implementation.
+        </p>
+
+        <article class="testimonials-card" data-slide="0">
+          <img
+            src="src/assets/images/image-man.png"
+            alt="Sandro profile avatar"
+          />
+
+          <div class="testimonials-card-info">
+            <p class="testimonials-card-text">
+              <span class="testimonials-mark">“</span>
+              Giorgi approaches each task with patience and responsibility. He
+              is consistent, detail-oriented, and focused on improving the final
+              result.
+              <span class="testimonials-mark">”</span>
+            </p>
+
+            <h3 class="testimonials-card-name">Sandro</h3>
+            <p class="testimonials-card-position">Project Manager</p>
+          </div>
+        </article>
+
+        <article class="testimonials-card active" data-slide="1">
+          <img
+            src="src/assets/images/image-woman.png"
+            alt="Alina profile avatar"
+          />
+
+          <div class="testimonials-card-info">
+            <p class="testimonials-card-text">
+              <span class="testimonials-mark">“</span>
+              Giorgi pays close attention to structure and detail. His work is
+              organized, clear, and focused on creating a smooth user
+              experience.
+              <span class="testimonials-mark">”</span>
+            </p>
+
+            <h3 class="testimonials-card-name">Alina</h3>
+            <p class="testimonials-card-position">Frontend Developer</p>
+          </div>
+        </article>
+
+        <article class="testimonials-card" data-slide="2">
+          <img
+            src="src/assets/images/image-woman.png"
+            alt="Kate profile avatar"
+          />
+
+          <div class="testimonials-card-info">
+            <p class="testimonials-card-text">
+              <span class="testimonials-mark">“</span>
+              Giorgi understands how to turn design ideas into clean and
+              functional interfaces. His layouts are thoughtful, balanced, and
+              easy to use.
+              <span class="testimonials-mark">”</span>
+            </p>
+
+            <h3 class="testimonials-card-name">Kate</h3>
+            <p class="testimonials-card-position">UI/UX Designer</p>
+          </div>
+        </article>
+
+        <article class="testimonials-card" data-slide="3">
+          <img
+            src="src/assets/images/image-man.png"
+            alt="Noah profile avatar"
+          />
+
+          <div class="testimonials-card-info">
+            <p class="testimonials-card-text">
+              <span class="testimonials-mark">“</span>
+              Working with Giorgi is easy because he keeps the code clean and
+              the layout logic simple. He builds with both design and usability
+              in mind.
+              <span class="testimonials-mark">”</span>
+            </p>
+
+            <h3 class="testimonials-card-name">Noah</h3>
+            <p class="testimonials-card-position">Web Developer</p>
+          </div>
+        </article>
+
+        <div class="testimonials-dots">
+          <button
+            class="testimonials-button"
+            type="button"
+            data-slide="0"
+            aria-label="Show testimonial 1"
+          ></button>
+
+          <button
+            class="testimonials-button active"
+            type="button"
+            data-slide="1"
+            aria-label="Show testimonial 2"
+          ></button>
+
+          <button
+            class="testimonials-button"
+            type="button"
+            data-slide="2"
+            aria-label="Show testimonial 3"
+          ></button>
+
+          <button
+            class="testimonials-button"
+            type="button"
+            data-slide="3"
+            aria-label="Show testimonial 4"
+          ></button>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2 class="contact-head">Contact Us</h2>
+
+        <p class="contact-text">
+          Have a project in mind or want to work together? Send me a message and
+          I will get back to you.
+        </p>
+
+        <form
+          id="contact-form"
+          class="contact-form"
+          action="https://jsonplaceholder.typicode.com/users"
+          method="POST"
+        >
+          <div class="input-up">
+            <input
+              type="text"
+              name="name"
+              placeholder="Your Name"
+              aria-label="Your Name"
+              required
+            />
+
+            <input
+              type="email"
+              name="email"
+              placeholder="Enter Your Email"
+              aria-label="Enter Your Email"
+              required
+            />
+
+            <input
+              type="url"
+              name="website"
+              placeholder="Enter Your Website"
+              aria-label="Enter Your Website"
+              required
+            />
+          </div>
+
+          <textarea
+            name="message"
+            placeholder="Enter Your Message"
+            aria-label="Enter Your Message"
+            required
+          ></textarea>
+
+          <button class="contact-button" type="submit">Contact Me</button>
+        </form>
+
+        <div class="contact-modal" id="contact-modal" aria-hidden="true">
+          <div class="contact-modal-content">
+            <p>
+              Thank you for getting in touch! We appreciate you contacting us.
+            </p>
+
+            <button class="contact-modal-button" type="button" id="close-modal">
+              Close
+            </button>
+          </div>
+        </div>
+      </section>
     </main>
+
+    <footer class="site-footer">
+      <a href="#home" class="footer-name">Giorgi Nonikashvili</a>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <ul class="footer-nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-social-links">
+        <a
+          href="https://www.facebook.com/giorgi.nonikashvili.414330/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Facebook profile"
+        >
+          <img src="src/assets/logos/fb-logo.png" alt="" />
+        </a>
+
+        <a
+          href="https://github.com/Gnonik1"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub profile"
+        >
+          <img src="src/assets/logos/github-logo.png" alt="" />
+        </a>
+
+        <a
+          href="https://www.instagram.com/g.nonik/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Instagram profile"
+        >
+          <img src="src/assets/logos/ig-logo.png" alt="" />
+        </a>
+
+        <a
+          href="https://www.linkedin.com/in/giorgi-nonikashvili-9b01b1331/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn profile"
+        >
+          <img src="src/assets/logos/in-logo.png" alt="" />
+        </a>
+      </div>
+
+      <p class="footer-copy">
+        © 2026 Giorgi Nonikashvili. All rights reserved.
+      </p>
+    </footer>
+
+    <script src="src/js/script.js"></script>
   </body>
 </html>
