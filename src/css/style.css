@@ -64,6 +64,20 @@ body {
   gap: 23px;
 }
 
+.menu-toggle {
+  display: none;
+  border: none;
+  background-color: transparent;
+  padding: 0;
+  cursor: pointer;
+}
+
+.menu-toggle img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
 .header-name {
   position: relative;
   display: inline-block;
@@ -102,7 +116,6 @@ body {
 .nav-list a {
   font-size: 21px;
   font-weight: 400;
-  letter-spacing: 3%;
   transition: color 0.2s ease;
 }
 
@@ -340,8 +353,7 @@ body {
   overflow: hidden;
   transition:
     transform 0.25s ease,
-    box-shadow 0.25s ease,
-    border-color 0.25s ease;
+    box-shadow 0.25s ease;
 }
 
 .service-card::before {
@@ -451,9 +463,7 @@ body {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  transition:
-    transform 0.25s ease,
-    opacity 0.25s ease;
+  transition: transform 0.25s ease;
 }
 
 .project-card:hover {
@@ -527,8 +537,9 @@ body {
 }
 
 .testimonials-card img {
-  max-width: 245px;
-  min-height: 255px;
+  width: 245px;
+  height: 255px;
+  flex-shrink: 0;
   margin: 48px 11px 48px 48px;
   object-fit: cover;
 }
@@ -640,13 +651,10 @@ body {
 
 .input-up {
   width: 100%;
-  display: flex;
-  margin-bottom: 40px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 25px;
-}
-
-.input-up input {
-  flex: 1;
+  margin-bottom: 40px;
 }
 
 .contact-form input,
@@ -731,6 +739,15 @@ body {
 }
 
 .site-footer {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.footer-content {
   max-width: 807px;
   width: 100%;
   margin: 0 auto;
@@ -827,20 +844,667 @@ body {
 }
 
 .footer-copy {
+  width: 100%;
+  min-height: 84px;
+  padding: 30px 32px;
+  background-color: #121212;
+  color: #c7c7c7;
   font-size: 16px;
   font-weight: 400;
-  color: #c7c7c7;
   text-align: center;
-  background-color: #121212;
-  width: 100vw;
-  min-height: 84px;
-  margin-left: calc(50% - 50vw);
-  margin-right: calc(50% - 50vw);
-  padding: 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 1280px) {
+  .header-container {
+    max-width: 1180px;
+  }
+
+  .nav-list {
+    gap: 16px;
+  }
+
+  .nav-list a,
+  .cv-button {
+    font-size: 18px;
+  }
+
+  #home {
+    gap: 80px;
+  }
+
+  .home-information {
+    max-width: 620px;
+  }
+
+  .home-profession {
+    font-size: 78px;
+  }
+
+  .home-photo {
+    max-width: 360px;
+  }
+
+  #about {
+    gap: 80px;
+  }
+
+  .about-photo {
+    max-width: 360px;
+    height: 520px;
+    margin-left: 0;
+  }
+
+  .about-wrapper {
+    max-width: 620px;
+  }
+
+  .projects-grid {
+    gap: 44px;
+  }
+}
+
+@media (max-width: 1100px) {
+  .header-container {
+    flex-wrap: wrap;
+    justify-content: center;
+    row-gap: 24px;
+    column-gap: 32px;
+  }
+
+  .header-name {
+    width: 100%;
+    margin-right: 0;
+    text-align: center;
+  }
+
+  .site-nav {
+    margin-right: 0;
+  }
+
+  .nav-list {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+  }
+
+  .nav-list a,
+  .cv-button {
+    font-size: 18px;
+  }
+
+  .cv-button {
+    padding: 12px 22px;
+  }
+
+  .services-cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 31px;
+  }
+
+  .service-card {
+    min-width: 0;
+  }
+
+  .service-title {
+    font-size: 28px;
+    line-height: 1.15;
+  }
+
+  .service-description {
+    max-width: none;
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 1024px) {
+  #home {
+    flex-direction: column;
+    align-items: center;
+    gap: 56px;
+    margin-bottom: 120px;
+  }
+
+  .home-information {
+    max-width: 720px;
+    text-align: center;
+  }
+
+  .home-intro {
+    margin-top: 0;
+  }
+
+  .home-profession {
+    font-size: 68px;
+  }
+
+  .home-profession span:last-child {
+    text-align: center;
+  }
+
+  .home-description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .home-media {
+    width: 100%;
+    align-items: center;
+  }
+
+  .home-photo {
+    width: 100%;
+    max-width: 380px;
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 900px) {
+  .input-up {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (max-width: 768px) {
   .projects-grid {
     grid-template-columns: 1fr;
+    justify-items: center;
+  }
+
+  .project-card {
+    width: 100%;
+    max-width: 445px;
+  }
+
+  #about {
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+    margin-bottom: 90px;
+  }
+
+  .about-photo {
+    display: none;
+  }
+
+  .about-wrapper {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .about-description {
+    max-width: 100%;
+  }
+
+  .skills-list {
+    width: 100%;
+  }
+}
+
+@media (max-width: 700px) {
+  .header-container {
+    justify-content: space-between;
+    align-items: center;
+    row-gap: 0;
+    column-gap: 0;
+  }
+
+  .header-name {
+    width: auto;
+    margin-right: 0;
+    text-align: left;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .site-nav,
+  .cv-button {
+    display: none;
+  }
+
+  .site-header.menu-open .site-nav,
+  .site-header.menu-open .cv-button {
+    display: flex;
+  }
+
+  .site-header.menu-open .site-nav {
+    width: 100%;
+    justify-content: center;
+    margin-top: 24px;
+  }
+
+  .site-header.menu-open .nav-list {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .site-header.menu-open .cv-button {
+    margin: 22px auto 0;
+  }
+}
+
+@media (max-width: 650px) {
+  .site-header {
+    padding-top: 28px;
+    margin-bottom: 70px;
+  }
+
+  .header-container,
+  #home,
+  #about,
+  #services,
+  #projects,
+  #testimonials,
+  #contact,
+  .footer-content {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .header-container {
+    row-gap: 18px;
+  }
+
+  .header-name {
+    font-size: 22px;
+    letter-spacing: 0;
+  }
+
+  .header-name:hover {
+    letter-spacing: 0.02em;
+  }
+
+  .nav-list {
+    gap: 10px 14px;
+  }
+
+  .nav-list a {
+    font-size: 14px;
+    letter-spacing: 0.02em;
+  }
+
+  .cv-button {
+    font-size: 14px;
+    padding: 10px 18px;
+  }
+
+  #home {
+    gap: 36px;
+    margin-bottom: 90px;
+  }
+
+  .home-information {
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .home-intro {
+    font-size: 18px;
+  }
+
+  .home-name {
+    font-size: 22px;
+  }
+
+  .home-profession {
+    font-size: 46px;
+    line-height: 1.12;
+  }
+
+  .home-description {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-top: 20px;
+    margin-bottom: 24px;
+  }
+
+  .hire-button {
+    font-size: 16px;
+    padding: 12px 34px;
+  }
+
+  .home-photo {
+    max-width: 260px;
+    border-radius: 28px;
+  }
+
+  .home-media {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .social-links {
+    order: -1;
+    margin-top: 0;
+    margin-bottom: 26px;
+  }
+
+  .home-photo {
+    order: 1;
+  }
+
+  .social-links img {
+    width: 28px;
+    height: 28px;
+  }
+
+  .social-links a:nth-child(2) img {
+    width: 32px;
+    height: 32px;
+  }
+
+  .hire-button {
+    display: none;
+  }
+
+  #about {
+    flex-direction: column;
+    align-items: center;
+    gap: 36px;
+    margin-bottom: 90px;
+  }
+
+  .about-wrapper {
+    max-width: 100%;
+    text-align: left;
+  }
+
+  .about-title,
+  .services-head,
+  .projects-head,
+  .testimonials-head,
+  .contact-head {
+    font-size: 38px;
+    line-height: 1.15;
+    text-align: center;
+  }
+
+  .about-description,
+  .services-text,
+  .projects-text,
+  .testimonials-text,
+  .contact-text {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .skill-info {
+    font-size: 17px;
+  }
+
+  .progress-bar {
+    height: 10px;
+  }
+
+  .services-cards {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    margin-bottom: 90px;
+  }
+
+  .service-card {
+    min-height: 240px;
+    padding: 34px 22px;
+  }
+
+  .service-card:hover {
+    transform: translateY(-4px);
+  }
+
+  .service-title {
+    font-size: 24px;
+    line-height: 1.2;
+  }
+
+  .service-description {
+    font-size: 15px;
+    line-height: 1.55;
+  }
+
+  .projects-filter {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 50px;
+  }
+
+  .filter-button {
+    font-size: 15px;
+    padding: 9px 14px;
+    border-radius: 10px;
+  }
+
+  .projects-grid {
+    gap: 48px;
+    margin-bottom: 90px;
+  }
+
+  .project-card {
+    max-width: 360px;
+    min-height: auto;
+  }
+
+  .project-image {
+    max-width: 100%;
+    height: 260px;
+    padding: 14px;
+    margin-bottom: 24px;
+  }
+
+  .project-title {
+    font-size: 22px;
+  }
+
+  .project-category {
+    font-size: 15px;
+  }
+
+  .project-description {
+    font-size: 14px;
+    line-height: 1.55;
+  }
+
+  .testimonials-card.active {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .testimonials-card {
+    min-height: auto;
+    margin-bottom: 40px;
+    padding: 28px 20px;
+  }
+
+  .testimonials-card img {
+    width: 140px;
+    height: 145px;
+    max-width: none;
+    min-height: 0;
+    margin: 0 0 22px;
+    object-fit: cover;
+  }
+
+  .testimonials-card-info {
+    align-items: flex-start;
+    width: 100%;
+  }
+
+  .testimonials-card-text {
+    max-width: 100%;
+    margin: 0 0 16px;
+    font-size: 15px;
+    line-height: 1.6;
+    text-align: left;
+  }
+
+  .testimonials-mark {
+    font-size: 24px;
+  }
+
+  .testimonials-card-name {
+    font-size: 18px;
+  }
+
+  .testimonials-card-position {
+    font-size: 14px;
+  }
+
+  .testimonials-dots {
+    gap: 7px;
+    margin-bottom: 80px;
+  }
+
+  .testimonials-button {
+    width: 38px;
+    height: 10px;
+  }
+
+  #contact {
+    margin-bottom: 90px;
+  }
+
+  .input-up {
+    gap: 18px;
+    margin-bottom: 18px;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    width: 100%;
+    min-width: 0;
+    font-size: 15px;
+    padding: 16px 18px;
+    border-radius: 10px;
+  }
+
+  .contact-form textarea {
+    min-height: 130px;
+    margin-bottom: 24px;
+  }
+
+  .contact-button {
+    width: 100%;
+    max-width: 260px;
+    font-size: 16px;
+    padding: 13px 28px;
+  }
+
+  .footer-name {
+    order: 1;
+  }
+
+  .footer-nav {
+    order: 3;
+    margin-bottom: 42px;
+  }
+
+  .footer-nav-list {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .footer-nav-list a {
+    font-size: 16px;
+  }
+
+  .footer-social-links {
+    order: 2;
+    margin-bottom: 64px;
+  }
+
+  .footer-social-links img {
+    width: 28px;
+    height: 28px;
+  }
+
+  .footer-social-links a[href*="github"] img {
+    width: 32px;
+    height: 32px;
+  }
+
+  .footer-copy {
+    order: 4;
+  }
+}
+
+@media (max-width: 430px) {
+  .header-container,
+  #home,
+  #about,
+  #services,
+  #projects,
+  #testimonials,
+  #contact,
+  .footer-content {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .site-header {
+    margin-bottom: 56px;
+  }
+
+  .nav-list {
+    gap: 8px 12px;
+  }
+
+  .nav-list a {
+    font-size: 13px;
+  }
+
+  .cv-button {
+    font-size: 13px;
+    padding: 9px 16px;
+  }
+
+  .home-profession {
+    font-size: 40px;
+  }
+
+  .home-photo {
+    max-width: 230px;
+  }
+
+  .about-title,
+  .services-head,
+  .projects-head,
+  .testimonials-head,
+  .contact-head {
+    font-size: 34px;
+  }
+
+  .services-text,
+  .projects-text,
+  .testimonials-text,
+  .contact-text,
+  .about-description {
+    font-size: 14px;
+  }
+
+  .project-card {
+    max-width: 100%;
+  }
+
+  .project-image {
+    height: 230px;
+  }
+
+  .testimonials-card {
+    padding: 24px 16px;
+  }
+
+  .filter-button {
+    font-size: 14px;
+    padding: 8px 12px;
   }
 }
