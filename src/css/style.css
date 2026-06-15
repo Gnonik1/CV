@@ -474,6 +474,10 @@ body {
   color: #fd6f00;
 }
 
+.projects-grid .project-card.is-hidden {
+  display: none;
+}
+
 .project-title {
   font-size: 28px;
   font-weight: 600;
